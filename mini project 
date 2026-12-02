@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Information Portal</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: lavender;
+    color: midnightblue;
+}
+
+header {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 4px solid goldenrod;
+}
+
+header h1 {
+    color: gold;
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: pink;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+nav {
+    background-color: navy;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: lightgoldenrodyellow;
+    text-decoration: none;
+    margin: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: hotpink;
+}
+
+.container {
+    padding: 25px;
+}
+
+.welcome {
+    background-color: white;
+    color: midnightblue;
+    text-align: center;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid goldenrod;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    color: navy;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: deeppink;
+    font-style: italic;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    color: midnightblue;
+    padding: 22px;
+    flex: 1;
+    min-width: 180px;
+    text-align: center;
+    border-radius: 15px;
+    border: 2px solid goldenrod;
+    box-shadow: 0 4px 10px gray;
+}
+
+.card h3 {
+    color: navy;
+    margin-bottom: 12px;
+}
+
+.card p {
+    background-color: pink;
+    color: midnightblue;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.details {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 15px;
+    border-left: 6px solid goldenrod;
+}
+
+.details h2 {
+    color: navy;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: navy;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    background-color: lavender;
+    color: midnightblue;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid white;
+}
+
+.announcement {
+    background-color: white;
+    color: midnightblue;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 15px;
+    border: 2px solid goldenrod;
+}
+
+.announcement h2 {
+    color: navy;
+    margin-bottom: 12px;
+}
+
+.announcement p {
+    margin: 10px 0;
+}
+
+footer {
+    background-color: midnightblue;
+    color: lightgoldenrodyellow;
+    text-align: center;
+    padding: 22px;
+    margin-top: 25px;
+    border-top: 4px solid goldenrod;
+    line-height: 2;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STUDENT INFORMATION PORTAL</h1>
+    <p>Learn • Achieve • Succeed</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Profile</a>
+    <a href="#">Academics</a>
+    <a href="#">Attendance</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="welcome">
+        <h2>Welcome to Student Portal</h2>
+        <p>Your Education, Your Future, Your Success!</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Students</h3>
+            <p>1200+ Students</p>
+        </div>
+
+        <div class="card">
+            <h3>Courses</h3>
+            <p>15+ Courses</p>
+        </div>
+
+        <div class="card">
+            <h3>Attendance</h3>
+            <p>95% Average</p>
+        </div>
+
+        <div class="card">
+            <h3>Faculty</h3>
+            <p>60+ Teachers</p>
+        </div>
+
+    </div>
+
+    <div class="details">
+        <h2>Student Details</h2>
+
+        <table>
+            <tr>
+                <th>Student ID</th>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Department</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>10th</td>
+                <td>Science</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Priya</td>
+                <td>10th</td>
+                <td>Commerce</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Arjun</td>
+                <td>9th</td>
+                <td>Science</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="announcement">
+        <h2>Latest Announcements</h2>
+        <p>★ Examination timetable will be announced soon.</p>
+        <p>★ Student registration is now open.</p>
+        <p>★ Annual sports day coming soon.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Contact: studentportal@gmail.com</p>
+    <p>Student Information Portal</p>
+    <p>© 2026 All Rights Reserved.</p>
+    <p>Learn • Achieve • Succeed</p>
+</footer>
+
+</body>
+</html>
