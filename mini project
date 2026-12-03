@@ -183,7 +183,7 @@ footer {
 <div class="container">
 
     <div class="welcome" id="home">
-        <h2>Welcome, Harsha!</h2>
+        <h2>Welcome, Sumaya!</h2>
         <p>Welcome to your Student Information Dashboard.
         View your academic details and college activities here.</p>
     </div>
@@ -213,11 +213,11 @@ footer {
     <div class="section" id="profile">
         <h2>Student Profile</h2>
         <table>
-            <tr><th>Student Name</th><td>Harsha</td></tr>
+            <tr><th>Student Name</th><td>Sumaya</td></tr>
             <tr><th>Roll Number</th><td>125</td></tr>
             <tr><th>Date of Birth</th><td>12-05-2009</td></tr>
-            <tr><th>Gender</th><td>Male</td></tr>
-            <tr><th>Email</th><td>harsha@example.com</td></tr>
+            <tr><th>Gender</th><td>Female</td></tr>
+            <tr><th>Email</th><td>Sumaya@example.com</td></tr>
             <tr><th>Parent Name</th><td>Rajesh Sharma</td></tr>
             <tr><th>Contact</th><td>9876543210</td></tr>
             <tr><th>Address</th><td>Vijayawada, Andhra Pradesh</td></tr>
